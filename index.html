@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Understand what happens at every step during IVF treatment, from your first consultation and ovarian stimulation to embryo transfer and pregnancy testing.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23b65c78'/%3E%3Cpath d='M32 13c-8 0-15 6-15 14 0 12 15 24 15 24s15-12 15-24c0-8-7-14-15-14zm0 20a7 7 0 1 1 0-14 7 7 0 0 1 0 14z' fill='white'/%3E%3C/svg%3E">
+  <title>Inside IVF Procedure: Understand What Happens at Every Step During an IVF Treatment</title>
+  <style>
+    :root {
+      --ink: #1f2933;
+      --muted: #637381;
+      --line: #dde5e8;
+      --cream: #f7f4ef;
+      --rose: #b65c78;
+      --rose-dark: #873f59;
+      --rose-soft: #f6edf1;
+      --teal: #2d7c78;
+      --teal-soft: #edf7f5;
+      --white: #fff;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--white);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.75;
+    }
+
+    .topbar {
+      background: var(--ink);
+      color: #dce4e7;
+      font-size: 0.82rem;
+      text-align: center;
+      padding: 8px 20px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--cream), #fff 72%);
+      border-bottom: 1px solid var(--line);
+      padding: 64px 24px 56px;
+    }
+
+    .hero-inner {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--teal);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      line-height: 1.22;
+      letter-spacing: -0.025em;
+    }
+
+    h1 {
+      max-width: 720px;
+      margin: 0 0 20px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.35rem, 6vw, 4.5rem);
+      font-weight: 700;
+    }
+
+    .dek {
+      max-width: 660px;
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 2vw, 1.22rem);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .meta strong { color: var(--ink); }
+
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 760px) 220px;
+      gap: 64px;
+      max-width: 1044px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    article { min-width: 0; }
+
+    article > p:first-of-type::first-letter {
+      float: left;
+      margin: 8px 8px 0 0;
+      color: var(--rose);
+      font-family: Georgia, serif;
+      font-size: 4.2rem;
+      line-height: 0.72;
+    }
+
+    article p { margin: 0 0 20px; }
+
+    article h2 {
+      margin: 52px 0 18px;
+      padding-top: 8px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.65rem, 4vw, 2.25rem);
+    }
+
+    article h3 {
+      margin: 34px 0 12px;
+      color: var(--rose-dark);
+      font-size: 1.25rem;
+    }
+
+    article ul {
+      margin: 12px 0 24px;
+      padding: 22px 24px 22px 48px;
+      border: 1px solid #eadde3;
+      border-radius: 12px;
+      background: var(--rose-soft);
+    }
+
+    article li { padding: 4px 0; }
+
+    .step {
+      position: relative;
+      margin: 26px 0;
+      padding: 28px 28px 24px 88px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #fff;
+      box-shadow: 0 12px 35px rgba(31, 41, 51, 0.06);
+    }
+
+    .step-number {
+      position: absolute;
+      top: 24px;
+      left: 24px;
+      display: grid;
+      width: 44px;
+      height: 44px;
+      place-items: center;
+      border-radius: 50%;
+      color: #fff;
+      background: var(--rose);
+      font-weight: 800;
+    }
+
+    .step h3 { margin-top: 0; }
+
+    .toc {
+      position: sticky;
+      top: 24px;
+      align-self: start;
+      margin-top: 16px;
+      padding: 18px;
+      border-left: 2px solid var(--teal);
+    }
+
+    .toc strong {
+      display: block;
+      margin-bottom: 10px;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .toc a {
+      display: block;
+      margin: 7px 0;
+      color: var(--muted);
+      font-size: 0.86rem;
+      text-decoration: none;
+    }
+
+    .toc a:hover { color: var(--teal); }
+
+    .callout {
+      margin: 28px 0;
+      padding: 22px 24px;
+      border-left: 4px solid var(--teal);
+      border-radius: 0 10px 10px 0;
+      background: var(--teal-soft);
+    }
+
+    .cta {
+      margin: 46px 0 18px;
+      padding: 32px;
+      border-radius: 16px;
+      color: #fff;
+      background: linear-gradient(135deg, var(--rose-dark), #9d5068);
+      text-align: center;
+    }
+
+    .cta h2 { margin: 0 0 8px; color: #fff; }
+
+    .cta p { margin: 0 0 18px; color: #f9edf2; }
+
+    .cta a {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 999px;
+      color: var(--rose-dark);
+      background: #fff;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    details {
+      border-top: 1px solid var(--line);
+      padding: 16px 0;
+    }
+
+    details:last-of-type { border-bottom: 1px solid var(--line); }
+
+    summary {
+      cursor: pointer;
+      font-weight: 800;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker { display: none; }
+
+    summary::before {
+      content: "+";
+      display: inline-block;
+      width: 24px;
+      color: var(--rose);
+    }
+
+    details[open] summary::before { content: "–"; }
+
+    details p { margin: 10px 0 0 24px; }
+
+    .disclaimer {
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+
+    @media (max-width: 900px) {
+      .layout { grid-template-columns: minmax(0, 760px); max-width: 808px; }
+      .toc { display: none; }
+    }
+
+    @media (max-width: 560px) {
+      .hero { padding: 44px 20px 40px; }
+      .layout { padding: 32px 20px 64px; }
+      .step { padding: 76px 20px 20px; }
+      .step-number { top: 18px; left: 20px; }
+      article ul { padding-right: 18px; padding-left: 38px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">Nandi IVF | Compassionate fertility care</div>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Fertility guide</p>
+      <h1>Inside IVF Procedure: Understand What Happens at Every Step During an IVF Treatment</h1>
+      <p class="dek">A step-by-step guide to IVF treatment, from consultation and preparation through embryo transfer and the pregnancy test.</p>
+      <div class="meta">
+        <span>By <strong>Nandi IVF</strong></span>
+        <span>12 min read</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <article>
+      <p>IVF treatment involves several steps. IVF specialists at Nandi IVF, the <a href="https://www.nandiivf.com/best-ivf-centre-in-rohini/">Best IVF centre in Rohini</a>, support couples from different walks of life and help them understand their options on the path to parenthood. Treatment can bring emotional and physical challenges, so it is important to feel informed and supported throughout the process.</p>
+
+      <p>In vitro fertilization (IVF) is an assisted reproductive technology in which eggs and sperm are fertilized in a laboratory outside the body. It may be considered when a couple is having difficulty conceiving. The experience can affect people physically and emotionally, and stress may make an already difficult period harder to manage.</p>
+
+      <p>Infertility is generally described as being unable to conceive after a year of regular unprotected sex. If you have concerns about fertility, speak with a qualified clinician; they can advise when to seek assessment based on age, health history and other factors. This article explains common IVF steps and the time involved.</p>
+
+      <div class="callout">
+        <strong>Good to know:</strong> Every IVF plan is individualized. Your fertility specialist will consider medical history, test results, age and reproductive goals before recommending an approach.
+      </div>
+
+      <h2 id="when-is-ivf-used">When Might IVF Be Recommended?</h2>
+      <p>An IVF procedure may be considered when infertility is associated with conditions such as:</p>
+      <ul>
+        <li>Blocked or damaged fallopian tubes</li>
+        <li>Low sperm count or other sperm-related issues</li>
+        <li>Endometriosis</li>
+        <li>Polycystic ovary syndrome (PCOS) or other ovarian concerns</li>
+        <li>Uterine fibroids or uterine problems</li>
+        <li>A risk of passing on a genetic condition</li>
+        <li>Unexplained infertility</li>
+      </ul>
+
+      <h2 id="steps">Steps Involved in an IVF Procedure</h2>
+
+      <section class="step" id="consultation">
+        <span class="step-number">1</span>
+        <h3>Consultation with a Doctor</h3>
+        <p>The first step is to consult a fertility doctor. The doctor will review your and your partner's health and medical history, assess any previous test results and discuss possible causes of infertility.</p>
+        <p>Share relevant information openly so your doctor can understand your situation. The consultation is also a chance to discuss the recommended treatment, stimulation medicines, expected timeline and costs.</p>
+      </section>
+
+      <section class="step" id="tests">
+        <span class="step-number">2</span>
+        <h3>Preparation for the Procedure</h3>
+        <p>Your doctor may recommend pre-IVF tests to assess your health and investigate possible causes of infertility. Testing may include:</p>
+        <ul>
+          <li>Blood tests</li>
+          <li>Male fertility tests and semen analysis</li>
+          <li>Pelvic ultrasound</li>
+          <li>Infectious disease screening</li>
+          <li>Uterine evaluation</li>
+        </ul>
+      </section>
+
+      <section class="step" id="stimulation">
+        <span class="step-number">3</span>
+        <h3>Medication and Monitoring</h3>
+        <p>Controlled ovarian hyperstimulation (COH) begins with an ultrasound assessment of the ovaries and uterus. If your doctor considers it appropriate, fertility medicines are used to encourage the ovaries to mature multiple eggs during the cycle. Medicines may be taken orally or by injection, and stimulation often takes around two weeks.</p>
+        <p>During this period, you will visit the clinic for blood tests and scans so your care team can monitor hormone levels and follicular development, assess your response and choose the timing of egg retrieval.</p>
+      </section>
+
+      <div class="callout">
+        <strong>Possible side effects:</strong> Hormonal changes during stimulation may cause bloating, cramping, breast tenderness, mood changes or headaches. Your health care provider will monitor your response and discuss potential risks, including ovarian hyperstimulation.
+      </div>
+
+      <section class="step" id="retrieval">
+        <span class="step-number">4</span>
+        <h3>Egg Retrieval and Fertilization</h3>
+        <p>Egg retrieval is usually performed under sedation. You may feel tired afterward, so plan for rest and follow your clinic's instructions. A sperm sample is collected from your partner or, when appropriate, donor sperm is used as part of the treatment plan.</p>
+        <p>In the laboratory, eggs are fertilized with sperm under controlled conditions. Depending on the circumstances, techniques such as intracytoplasmic sperm injection (ICSI), assisted hatching or preimplantation genetic testing may be discussed. Your specialist can explain their purpose, benefits and limitations.</p>
+      </section>
+
+      <section class="step" id="embryos">
+        <span class="step-number">5</span>
+        <h3>Embryo Evaluation</h3>
+        <p>After fertilization, embryologists monitor embryo development, often daily, to assess which embryos may be suitable for transfer. Your doctor will explain the available options based on your treatment plan.</p>
+      </section>
+
+      <section class="step" id="transfer">
+        <span class="step-number">6</span>
+        <h3>Embryo Transfer</h3>
+        <p>Embryo transfer may take place around the third day after fertilization or later, when embryos reach the blastocyst stage, often around day five. The specialist gently passes a thin, flexible catheter through the cervix and places the embryo in the uterus, usually with ultrasound guidance.</p>
+        <p>The procedure generally takes about 5 to 10 minutes and does not usually require sedation. Some people experience mild cramping.</p>
+      </section>
+
+      <section class="step" id="waiting">
+        <span class="step-number">7</span>
+        <h3>Waiting and Pregnancy Testing</h3>
+        <p>After embryo transfer, you will wait until the date advised by your doctor to take a blood test. The result can be an emotional moment. Follow your clinic's instructions about medication and when to test.</p>
+      </section>
+
+      <h2 id="conclusion">Conclusion</h2>
+      <p>IVF can offer an option for couples experiencing infertility, including when the cause is unclear. The process typically includes consultation and testing, ovarian stimulation, egg retrieval, fertilization in the laboratory, embryo transfer and a blood test to check for pregnancy.</p>
+      <p>Results vary based on individual circumstances, including age, diagnosis and other health factors. At Nandi IVF, you can speak with senior IVF specialist and clinical director Dr. Payal Bajaj about a treatment plan tailored to your medical history.</p>
+
+      <div class="cta">
+        <h2>Ready to Discuss Your Fertility Options?</h2>
+        <p>Meet with the Nandi IVF team for an individualized consultation.</p>
+        <a href="#" aria-label="Book an IVF consultation">Book a Consultation</a>
+      </div>
+
+      <h2 id="faqs">FAQs</h2>
+      <details>
+        <summary>Is IVF treatment painful?</summary>
+        <p>Experiences vary. Egg retrieval is usually performed under sedation, while embryo transfer generally does not require sedation. Some people may experience mild cramps or discomfort, and fertility medicines can have side effects. Ask your doctor what to expect in your case.</p>
+      </details>
+      <details>
+        <summary>What is done to prepare for IVF treatment?</summary>
+        <p>Preparation may include blood tests, semen analysis, ultrasound, infectious disease screening and uterine evaluation. Your doctor will explain any medicines, additional tests or lifestyle changes relevant to your treatment.</p>
+      </details>
+      <details>
+        <summary>What is the best age to get IVF?</summary>
+        <p>Age is one factor that can affect fertility and IVF outcomes, but there is no single best age for everyone. A fertility specialist can discuss your individual circumstances and options.</p>
+      </details>
+      <details>
+        <summary>How soon can I try after a failed IVF procedure?</summary>
+        <p>Some people may be able to consider another cycle after four to six weeks, but the appropriate timing depends on your treatment and recovery. Ask your doctor before starting another cycle.</p>
+      </details>
+
+      <p class="disclaimer">This article is for general information only and does not replace personalized medical advice. Consult a qualified fertility specialist about diagnosis and treatment.</p>
+    </article>
+
+    <aside class="toc" aria-label="Table of contents">
+      <strong>On this page</strong>
+      <a href="#when-is-ivf-used">When is IVF used?</a>
+      <a href="#steps">IVF steps</a>
+      <a href="#consultation">Consultation</a>
+      <a href="#tests">Tests</a>
+      <a href="#stimulation">Stimulation</a>
+      <a href="#retrieval">Retrieval</a>
+      <a href="#embryos">Embryo evaluation</a>
+      <a href="#transfer">Embryo transfer</a>
+      <a href="#waiting">Pregnancy test</a>
+      <a href="#faqs">FAQs</a>
+    </aside>
+  </main>
+</body>
+</html>
